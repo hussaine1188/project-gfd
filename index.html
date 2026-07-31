@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Happy Girlfriends Day 🤍</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="ambient-canvas"></canvas>
+
+  <div id="audio-control" class="hidden">
+    <button id="toggle-audio" aria-label="Toggle Music">
+      <span class="disc">🎵</span>
+    </button>
+  </div>
+  <audio id="bg-music" src="music.mp3" loop preload="auto"></audio>
+
+  <div id="polaroid-overlay"></div>
+
+  <section id="sec-password" class="view-section active">
+    <div class="glass-card text-center">
+      <h1 class="font-title main-heading">Happy Girlfriends Day 🤍</h1>
+      <p class="subtitle">I made something for my favourite person.</p>
+      
+      <div class="lock-wrapper">
+        <div class="lock-icon" id="lock-icon">🔒</div>
+        <input type="password" id="pass-input" maxlength="6" inputmode="numeric" placeholder="••••••" autocomplete="off">
+        <p id="pass-hint" class="hint-text hidden">Hint 🤭<br><span>It’s either my birthday or our anniversary date.</span></p>
+        <button id="btn-unlock" class="btn-primary">Unlock</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="sec-music" class="view-section hidden opacity-0">
+    <div class="glass-card text-center">
+      <div class="heart-icon">🤍</div>
+      <p class="prompt-text">Before you begin…</p>
+      <p class="prompt-subtext">Press play. I promise it’ll make this feel even more special.</p>
+      <button id="btn-play-music" class="btn-primary">▶ Play</button>
+    </div>
+  </section>
+
+  <main id="main-content" class="hidden opacity-0">
+    
+    <section id="sec-hero">
+      <div class="hero-img-container">
+        <img id="hero-img" src="images/hero.jpg" alt="Hero Image">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-caption text-center">
+        <h1 class="font-title" id="hero-title">Happy Girlfriends Day</h1>
+        <h2 class="font-title">My Beautiful Wife 🤍</h2>
+        <div class="scroll-indicator">
+          <span>↓</span>
+          <p>Scroll</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sec-letter" class="container">
+      <div class="letter-paper">
+        
+        <p class="letter-p letter-header" id="interactive-sunflower">
+          HAPPY GIRLFRIENDS DAYYYYYYY MERI JAANNNNNN 🤭🤍<span class="clickable-emoji">🌻</span>
+        </p>
+
+        <p class="letter-p">
+          Okay okay firstly… Happy Girlfriends Day to the BEST girlfriend everrrrr. Like genuinely. I know people say that alot but im actually right so🤷🏻‍♂️🤭.
+        </p>
+
+        <p class="letter-p">
+          I love you sooo much Sibgha. More than you’ll probably ever fully understand. Every single day i somehow find another reason to love you even more and idek how thats possible because i already thought i loved you the maximum amount a human could🙃.
+        </p>
+
+        <p class="letter-p">
+          Thank you. Thank you for choosing me. Thank you for loving me. Thank you for staying. Thank you for putting up with my nonsense every single day🤭. Thank you for making me feel like the luckiest guy alive because i genuinely believe i am.
+        </p>
+
+        <p class="letter-p">
+          Babe i say this alot but i dont think ill ever stop saying it because i never want you to forget it. You are the best thing that has ever happened to me. Allah gave me alot of blessings in life Alhamdulillah but you… YOU ARE THE BIGGEST ONE. Sometimes i still sit there and think “How did i get this lucky?“🙃.
+        </p>
+
+        <p class="letter-p">
+          Out of everyone… i got you. AND THAT IS INSANEEEE.
+        </p>
+
+        <p class="letter-p" data-memory="reel">
+          I still remember all the little things that got us here. The reel. “Anything for my favourite snake.”
+        </p>
+
+        <p class="letter-p" data-memory="hug">
+          The first hug(the BEST hug btw🤭). Us being nervous. Me pretending not to be nervous😭. Hardly eating the food.
+        </p>
+
+        <p class="letter-p" data-memory="kiss">
+          The first kiss. The sneaking around.
+        </p>
+
+        <p class="letter-p" data-memory="chem">
+          Picking you up after chem practical. The random car moments.
+        </p>
+
+        <p class="letter-p" data-memory="raya">
+          Those sneaky kisses in raya. Me always joking that oh the guards wont let me in. The freaky stuff. The extremely cute stuff :). Im grateful for it all🫠
+        </p>
+
+        <p class="letter-p">
+          Every single memory somehow became one of my favourite memories and the funniest thing is that if someone asked me what my favourite memory with you is, id genuinely struggle because every time we’re together somehow becomes my new favourite.
+        </p>
+
+        <p class="letter-p" data-memory="smile">
+          I miss you sooo fucking much meri jaan ☹️. I miss your smile. I miss hearing you laugh in person. I miss annoying you. I miss randomly looking at you for absolutely no reason. I miss holding your hand. I miss giving you unexpected kisses while you’re trying to escape because “Hassan stoppp koi dekh lega🤭.” (I would absolutely still do it again btw🤭) I love you soooo much meri jaan
+        </p>
+
+        <p class="letter-p">
+          I hate that sometimes all i can do is stare at pictures of you when all i want is to hug you. I hate that sometimes i have to settle for hearing your voice through a phone when id much rather just sit next to you and listen to you yap for hours😭. But if there is one thing distance has done, it has made me even more sure of us. Because every single day you somehow remind me why i fell in love with you in the first place.
+        </p>
+
+        <p class="letter-p">
+          Your good mornings.<br>
+          Your good nights.<br>
+          Your random updates.<br>
+          Your “ill show u my haul🤭”<br>
+          Your “i got this babe”<br>
+          Your telling me about your plans :)<br>
+          Even you scolding me when i do something stupid😭.<br>
+          Everything.
+        </p>
+
+        <p class="letter-p">
+          You make ordinary things feel special and thats one of my favourite things about you.
+        </p>
+
+        <p class="letter-p">
+          I genuinely admire you so much baby. Not just because you’re pretty(Not that we’re gonna ignore that because GODDDDD DAMNNNN😭😭😭) but because of the person you are.
+        </p>
+
+        <p class="letter-p">
+          You’re amazing. You’re caring and kind. You’re thoughtful. You’re incredibly strong even when you dont realize it yourself. You always try your best. And how u chose me.
+        </p>
+
+        <p class="letter-p">
+          I honestly dont think you realize how much you’ve changed me. You made me want to become better. A better boyfriend. A better son. A better friend. A better person.
+        </p>
+
+        <p class="letter-p">
+          Every version of myself that i imagine in the future is only possible because i met you. You make me want to deserve you more every single day. I promise ill keep trying too. Forever :).
+        </p>
+
+        <p class="letter-p">
+          I have never once doubted the future i want. Whenever i think about my future, ur automatically there. There isnt even another version in my head. I imagine us finally closing this stupid distance. Going on random drives. Going for food. Arguing over where to eat. Taking ugly pictures of each other. Watching movies. Doing grocery shopping. Celebrating birthdays together instead of through a phone. Celebrating anniversaries with hugs instead of countdowns. Coming home to you. Calling you my wife :). Hearing you call me your husband🤭. Growing old together🙃. Thats genuinely the only future i want.
+        </p>
+
+        <p class="letter-p">
+          People always ask what love feels like. I dont really know how to explain it but i think it feels alot like home. And somehow, You became mine :). You are my safe place. My favourite notification. My favourite voice. My favourite smile. My favourite person. My best friend. My girlfriend. My wife(🤭). My everything. I know i tease you alot. I know i annoy you alot😭. But please know that behind every stupid joke is someone who absolutely adores you. Someone who looks at you and still gets butterflies. Someone who still gets excited every time your name pops up on my phone. Someone who still reads old chats because he misses you😭. Someone who thanks Allah every single day that our paths crossed🙃.
+        </p>
+
+        <p class="letter-p">
+          And babe, I dont think ill ever be able to explain how grateful i am for you. You didn't just become my girlfriend. You became the person i tell everything to. The person i want every piece of good news to reach first. The person i miss before i even say goodbye. The person who somehow made life feel lighter just by existing. If one day, years from now, someone asks me what the best thing that ever happened to me was, I will always have the same answer: It was you. It will always be you :)
+        </p>
+
+        <p class="letter-p">
+          Sibgha I love you. I love your smile. I love your laugh. I love your eyes. I love your nose. I love your voice. I love your little habits. I love the way you care. I love the way you love me. I love every version of you. I love every memory we’ve made. I love every memory we still have left to make. And if i had to choose again…In every lifetime, every universe, every possibility, id still choose you without thinking twice.
+        </p>
+
+        <p class="letter-p">
+          Thank you for giving me Girlfriends Day to celebrate with you. Thank you for giving me another year of loving you. Thank you for existing. Im forever grateful that Allah created someone as amazing as you and decided that you would become my person 🫠. 
+        </p>
+
+        <p class="letter-p">
+          Take care of yourself meri jaan. Eat properly. Sleep properly. Dont overwork yourself. Keep smiling because that smile genuinely lights up my entire world. And whenever you miss me, just remember that there is a guy somewhere across the world who smiles like an idiot every time he thinks about you.(me if that wasnt obvious😭)
+        </p>
+
+        <p class="letter-p">
+          I love you soo soooo soooo much Sibgha. More than words. More than any distance. More than time. Always have and always will.
+        </p>
+
+        <p class="letter-p">
+          Happy Girlfriends Day meri beautiful beautiful beautiful wifeeeee🤭🤍.
+        </p>
+
+        <div class="counter-card glass-card text-center my-8">
+          <h3>We’ve been together for…</h3>
+          <div id="counter-display" class="counter-timer">
+            <span id="c-years">0</span> <small>years</small>
+            <span id="c-months">0</span> <small>months</small>
+            <span id="c-days">0</span> <small>days</small>
+          </div>
+          <p class="counter-sub">And I’ve loved every single second of it.</p>
+        </div>
+
+        <p class="letter-p letter-trigger-petals">
+          Till the end of our lives…<br><br>
+          And then some.<br><br>
+          Marry me quick btw😭.<br><br>
+          To making memories forever jaani🥂.<br><br>
+          I love you.<br><br>
+          Always.
+        </p>
+
+        <p class="letter-signature font-sig">
+          — Yours forever meri jaan,<br>
+          Your Hussain 🌻
+        </p>
+
+        <div class="easter-egg-ps text-center">
+          <p>PS: You’re still really fucking pretty😭🤍</p>
+        </div>
+
+        <div class="text-center transition-btn-wrapper">
+          <button id="btn-to-question" class="btn-primary">One last thing…</button>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="sec-question" class="view-section-inline hidden opacity-0">
+      <div class="glass-card text-center">
+        <h2 class="font-title question-text">Will you keep choosing me…<br>for every tomorrow?</h2>
+        <div class="btn-group">
+          <button id="btn-yes" class="btn-primary btn-choice">YES 🤍</button>
+          <button id="btn-no" class="btn-secondary btn-choice">NO 🙄</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <section id="sec-final" class="view-section hidden opacity-0">
+    <div class="final-bg-container">
+      <img id="final-img" src="images/ending.jpg" alt="Final Memory">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="final-content text-center">
+      <p class="font-title final-line-1">"You just made me the happiest guy alive🤍<br><small>(Again🤭)</small><br>I love you. Always."</p>
+      <div class="final-divider"></div>
+      <p class="font-title final-line-2">Till the end of our lives…<br>And then some.</p>
+      <p class="font-sig final-line-3">Always.<br>Your Hussain 🌻</p>
+    </div>
+  </section>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
